@@ -1,6 +1,6 @@
 {% set provider = "sshtunnel" %}
 {% set goname = "github.com/johanneswuerbach/terraform-provider-"+provider.lower() %}
-{% set version = "0.2.4" %}
+{% set version = "0.4.0" %}
 
 {% set name = goname.split('/')[-1] %}
 
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://{{ goname }}/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: e819295364b9557c95c90edd250f715dc4e5e3bf53082aaca18f3640bfd7c726
+  sha256: ccb40f540e3b13444982f03ecfb6bd317ad6b238d42edd363634262a001715af
 
 build:
   number: 0
